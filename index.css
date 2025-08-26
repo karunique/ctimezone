@@ -1,0 +1,97 @@
+body, html {
+    height: 100%;
+    display: flex;
+    justify-content: center;  /* Horizontally center */
+    align-items: center;      /* Vertically center */
+    background: linear-gradient(to right, #ff5f5f, #FEB47B, #f3fe9c); /* Pink, Orange, and Blue */
+}
+
+.mt {
+    background-color: #ff7d03;
+    color: white;
+    padding: 12px 20px;
+    border: 2px solid transparent;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+    border-radius:6px;
+height:50px;
+width:150px;
+text-shadow:black 3px 3px 3px;
+box-shadow:black 2px 2px 10px;
+border-color:rgb(179, 78, 1);
+}
+
+.mt:hover{
+    cursor:pointer;
+    transform: translateY(-5px) scale(1.05); /* Bounces up slightly */
+    transition:0.5s;
+    background-color:#ac5605;
+}
+
+
+.qt {
+background-color:#a7fe92;
+color:rgb(255, 255, 255);
+border-radius:6px;
+height:50px;
+width:150px;
+border-color:#849b45;
+text-shadow:black 3px 3px 3px;
+box-shadow:black 2px 2px 10px;
+}
+
+.qt:hover {
+    cursor:pointer;
+background-color:#738246;
+color:#ffffff;
+transition:0.5s;
+    transform: translateY(-5px) scale(1.05); /* Bounces up slightly */
+
+
+}
+
+.at {
+    transition: transform 0.3s ease;
+    background-color: rgb(255, 251, 126); 
+    color:#ffffff;
+    height:50px;
+ width:150px;
+ border-radius:6px;
+text-shadow:black 3px 3px 10px;
+box-shadow:black 2px 2px 10px;
+    border-color: rgb(200, 205, 56);
+}
+
+.at:hover{
+    cursor:pointer;
+    transform: translateY(-5px) scale(1.05); /* Bounces up slightly */
+    transition:0.6s;
+    background-color:#dfcd71;
+}
+
+.my {
+    background-color: rgb(255, 3, 3);
+    color:white;
+    border-radius:6px;
+height:50px;
+width:150px;
+border-color:#891f1f;
+text-shadow:black 3px 3px 3px;
+box-shadow:black 2px 2px 10px;
+}
+
+.my:hover{
+    cursor:pointer;
+    transition:0.5s;
+    transform: translateY(-5px) scale(1.05); /* Bounces up slightly */
+    background-color:rgb(185, 11, 11);
+}
+
+.timezone {
+    font-family:sans-serif;
+    color:white;
+      position: absolute;  /* This takes it out of the flex flow */
+  top: 20px;  /* You can adjust the position */
+  left: 20px;  /* You can adjust the position */
+  width: 150px;
+  height: 150px;
+}
